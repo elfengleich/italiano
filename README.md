@@ -8,8 +8,6 @@ https://www.youtube.com/watch?v=cnKkBQ32bsw
 
 
 
-[toc]
-
 ## Grammatik
 
 Gesamte Grammatik zum Herunterladen, als App oder auf der Seite lesen – mit Audiobeispielen
@@ -155,15 +153,4 @@ https://www.alphabeta.it/de/willkommen-bei-uns-1.html
 
 Alle Online-Italienisch-Kurse der Volkshochschulen in Deutschland
 https://www.volkshochschule.de/kursfinder.php?sortierung=beginnDatum&text=italienisch&kursart=onlineAngebot&kategorien=
-
-## Interessante Online-Kurse
-
-[A2.2 Berlin 11 Termine → 88.-](https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=796233)
-Di, 08.09.2026, 17:45 - 19:15
-
-[Auch A2 über Regionen → 66.-](https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=792962)
-Mo, 30.9.  19-20:30
-
-[Einmalkurs Weihnachten → 11.-](https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseDetail.aspx?id=796700)
-Mo 7.12. 17:45 bis 19:15
 
