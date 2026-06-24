@@ -1,6 +1,3 @@
-*aktualisiert am 24. Juni 2026 – mail@sandrawiegard.de*
-
-
 
 # Io voglio viaggare in Italia, in paese dei limoni 🎶
 
